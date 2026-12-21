@@ -1,8 +1,8 @@
 # Autonomy Beyond
 
-**Six free command-line utilities for AWS, Linux, networking and recovery planning.**
+**Free, open-source command-line utilities for AWS, Linux, networking and recovery planning.**
 
-[15 browser tools](https://autonomybeyond.com/#free) · [Technical guides](https://autonomybeyond.com/guides/) · [Paid toolkits and bundles](https://autonomybeyond.com/toolkits/)
+[Free browser tools](https://autonomybeyond.com/#free) · [Technical guides](https://autonomybeyond.com/guides/) · [Paid toolkits and bundles](https://autonomybeyond.com/toolkits/)
 
 ## Pick a task
 
@@ -25,4 +25,4 @@ Prefer a browser? [Try the same type of comparison online](https://autonomybeyon
 
 [Browse the paid collection](https://autonomybeyond.com/toolkits/) for downloadable Python tools, Excel workbooks, example datasets and HTML reports. Preview a sample report before purchasing.
 
-The six public utilities are MIT licensed. Commercial downloads have separate terms. Please use fictional data when filing issues.
+The public utilities are MIT licensed. Commercial downloads have separate terms. Please use fictional data when filing issues.
