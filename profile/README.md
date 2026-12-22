@@ -4,6 +4,12 @@
 
 [Free browser tools](https://autonomybeyond.com/#free) · [Technical guides](https://autonomybeyond.com/guides/) · [Paid toolkits and bundles](https://autonomybeyond.com/toolkits/)
 
+## How many support tickets erase a client’s monthly profit?
+
+Try [IT operations calculators](https://github.com/AutonomyBeyond/it-ops-calculators) with the sample contract. At 22 extra tickets, the month still earns $37.50. At 23, it loses $11.25. Change the numbers to test your own agreement.
+
+The same offline Python tool estimates AWS storage and IPv4 costs, disk growth, patch windows, recovery targets, backup space and staffing. [Download the release](https://github.com/AutonomyBeyond/it-ops-calculators/releases/latest) or [browse the examples](https://github.com/AutonomyBeyond/it-ops-calculators#choose-a-calculator).
+
 ## Pick a task
 
 | I want to… | Free utility |
